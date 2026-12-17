@@ -1,6 +1,6 @@
 # Entity Watchguard
 
-[![Marketplace](https://img.shields.io/badge/Marketplace%20%7C%20HACS-Custom-orange.svg)](https://www.hacs.xyz/docs/marketplace/)
+[![Home Assistant Marketplace](https://img.shields.io/badge/Home%20Assistant-Marketplace-41BDF5.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=LuckyTriple7&repository=ha-entity-watchguard&category=integration)
 [![Version](https://img.shields.io/github/v/release/LuckyTriple7/ha-entity-watchguard)](https://github.com/LuckyTriple7/ha-entity-watchguard/releases)
 
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/luckytriple7)
@@ -81,25 +81,19 @@ After an update, reload the browser once (Ctrl+F5 / Cmd+Shift+R).
 
 ### Coming from the standalone card (1.0.x)
 
-For 1.0.x the card was a separate HACS dashboard repository, *Entity Watchguard Card*. It is retired — remove it under **Settings → Marketplace** (Home Assistant 2026.11 and newer) or in HACS → Dashboard → Entity Watchguard Card → ⋮ → **Remove** (2026.10 and older). Until you do, both copies are loaded; that is harmless, only the first one defines the card, and the log reminds you. Your card configuration needs no changes.
+For 1.0.x the card was a separate dashboard repository, *Entity Watchguard Card*. It is retired — remove it under **Settings → Marketplace**. Until you do, both copies are loaded; that is harmless, only the first one defines the card, and the log reminds you. Your card configuration needs no changes.
 
+<!-- ha-marketplace:exclude-start -->
 ## Installation via the Marketplace
 
-**Home Assistant 2026.11 and newer** — HACS is built in as the **Marketplace**:
+Requires Home Assistant 2026.11 or newer.
 
-1. Open **Settings → Marketplace**
-2. Select **Add from link** (top right)
-3. Enter `LuckyTriple7/ha-entity-watchguard` under **GitHub link** → **Add**
-4. On the repository page select **Install** and confirm
-5. Restart Home Assistant if the Marketplace asks for it
+[![Open your Home Assistant instance and show this repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=LuckyTriple7&repository=ha-entity-watchguard&category=integration)
 
-**Home Assistant 2026.10 and older** — via HACS:
-
-1. Open HACS → **Integrations** → Menu (⋮) → **Custom repositories**
-2. Enter URL: `https://github.com/LuckyTriple7/ha-entity-watchguard`
-3. Category: **Integration** → **Add**
-4. Search for **Entity Watchguard** → **Download**
-5. Restart Home Assistant
+1. Select the button above — or open **Settings → Marketplace** and search for **Entity Watchguard**
+2. Select **Install** and confirm
+3. Restart Home Assistant if the Marketplace asks for it
+<!-- ha-marketplace:exclude-end -->
 
 ## Configuration
 
